@@ -1,19 +1,26 @@
-
-
 export const Search = () => {
   return (
     <>
-    <div className="searchContainer">
+      <div className="searchContainer">
         <div className="dropdown">
-            <button className="dropbtn">Select a game</button>
-            <div className="dropdown-content">
-                <a href="#">Game 1</a>
-                <a href="#">Game 2</a>
-                <a href="#">Game 3</a>
-            </div>
+          <select className="dropbtn" style={{ marginRight: 10 }}>
+            <option value="">Select a game</option>
+          </select>
         </div>
-        <input type="text" placeholder="Search..." />
-    </div>
+        <input type="text" placeholder="Search..." className="searchInput" />
+        <div>
+          <select className="dropbtn">
+            <option value="">Price</option>
+          </select>
+        </div>
+        <div>
+          <select
+            className="dropbtn"
+            style={{ borderLeft: "  solid rgb(59, 225, 154)" }}>
+            <option value="">Item Type</option>
+          </select>
+        </div>
+      </div>
     </>
   )
 }

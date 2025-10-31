@@ -1,13 +1,12 @@
-import { useState } from "react";
-import { InfoMenu } from "../infoMenu/InfoMenu";
-import "./index.css";
+import { useState } from "react"
+import { InfoMenu } from "../infoMenu/InfoMenu"
+import "./index.css"
 
-export const Barra = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
+const Barra = ({ contador }) => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
   const handleToggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
+    setIsMenuOpen(!isMenuOpen)
+  }
 
   return (
     <div className="barra">
@@ -17,7 +16,7 @@ export const Barra = () => {
         </div>
 
         <div className={`select-container ${isMenuOpen ? "hidden" : ""}`}>
-          <InfoMenu />
+          <InfoMenu Counter={contador} />
         </div>
       </div>
 
@@ -25,5 +24,6 @@ export const Barra = () => {
         <InfoMenu />
       </div>
     </div>
-  );
-};
+  )
+}
+export default Barra

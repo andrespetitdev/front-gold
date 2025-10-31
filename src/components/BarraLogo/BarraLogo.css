@@ -1,0 +1,55 @@
+.barraLogo-container {
+  display: flex;
+  align-items: center;
+  background-color: #1e1f2e;
+  padding: 20px 0;
+  border-top: 1px solid #2a2b3d;
+  border-bottom: 1px solid #2a2b3d;
+}
+
+.barraLogo-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 10px 20px;
+}
+
+.barraLogo-logos img {
+  width: 55px; /* tamaño pequeño y uniforme */
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  filter: brightness(0.9);
+  opacity: 0.8;
+}
+
+.barraLogo-logos img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+  filter: brightness(1);
+}
+
+.text {
+  color: #ccc;
+  font-size: 14px;
+  margin-top: 10px;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .barraLogo-logos {
+    gap: 15px;
+  }
+
+  .barraLogo-logos img {
+    width: 45px;
+  }
+
+  .text {
+    font-size: 12px;
+  }
+}

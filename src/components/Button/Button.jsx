@@ -7,10 +7,9 @@ export const Button = () => {
           width: 90,
           height: 32,
           background: "#37E39B",
-        }}
-      >
+        }}>
         <div>Sing in</div>
       </button>
     </div>
-  );
-};
+  )
+}

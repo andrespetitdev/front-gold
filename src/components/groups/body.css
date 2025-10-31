@@ -1,128 +1,238 @@
-.container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    height: 150vh;
-    margin: 0px;
-    padding-bottom: 100px;
-    color: white;
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  padding-bottom: 100px;
+  color: white;
 }
 
-.header{
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
 }
 
-.cardSelectorContainer{
-    display: flex;
-    flex-direction: column;
-    background-color: #303241;
-    height: 700px;
-    width: 60%;
-    padding: 15px;
-    justify-content: center;
-    align-items: center;
-    border: #737eca 1px solid;
+.cardSelectorContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: #303241;
+  width: 60%;
+  padding: 15px;
+  justify-content: center;
+  align-items: center;
+  border: #737eca 1px solid;
+  margin-top: 20px;
 }
 
-.cardContainer{
-    height: 650px;
-    background-color: #303241;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    padding: 15px;
-    gap: 12px;
-    justify-content: center;
-    align-items: center;
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
 }
 
 .card {
-    height: 180px;
-    min-width: 0px;
-    width: 140px;
-    gap: 10px;
-    padding: 5px;
-    background-color: rgba(75, 73, 94, 0.616);
+  background-color: rgba(75, 73, 94, 0.616);
+  width: 180px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: transform 0.2s ease-in-out;
 }
 
-.detailbtn {
-    height: 20px;
-    background-color: rgba(75, 73, 94, 0.82);
-    padding: 0px;
-    box-shadow: none;
-    color: white;
+.card img {
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+  border-radius: 6px;
+  background-color: #303241;
+  mix-blend-mode: multiply;
+  filter: brightness(1.1) contrast(1.1);
+}
+
+.detailsbtn,
+.addbtn {
+  height: 30px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.detailsbtn {
+  background-color: rgba(75, 73, 94, 0.82);
 }
 
 .addbtn {
-    height: 20px;
-    background-color: #4e5dbd;
-    padding: 0px;
-    box-shadow: none;
-    color: white;
+  background-color: #4e5dbd;
 }
 
-.searchContainer{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding-bottom: 10px;
+.searchContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-bottom: 10px;
 }
 
-  .dropbtn {
-    background-color: rgba(92, 88, 138, 0.616);
-    color: white;
-    padding: 16px;
-    font-size: 12px;
-    border: none;
-  }
-  
-   .dropdown {
-    position: relative;
-    display: inline-block;
-  }
-  
-   .dropdown-content {
-    display: none;
-    position: absolute;
-    background-color: #f1f1f1;
-    min-width: 160px;
-    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-    z-index: 1;
-  }
-  
-   .dropdown-content a {
-    color: black;
-    padding: 12px 12px;
-    text-decoration: none;
-    display: block;
-  }
-  
-   .dropdown-content a:hover {background-color: #ddd;}
-  
-   .dropdown:hover .dropdown-content {display: block;}
-  
-   .dropdown:hover .dropbtn {background-color: rgba(37, 27, 141, 0.767);} 
+.dropbtn {
+  background-color: rgba(92, 88, 138, 0.616);
+  color: white;
+  padding: 12px;
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+}
 
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
 
-@media screen and (max-width: 600px) {
-    .header{
-        font-size: 0.5rem;
-    }
-    .cardSelectorContainer{
-        width: 85%;
-        padding: 0px 0px 5px 0px;
-        flex-wrap: nowrap;
-    }
-    .cardContainer{
-        width: 100%;
-        padding: 5px;
-        gap: 5px;
-    }
-    .card{
-        min-width: 0;
-    }
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 12px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: rgba(37, 27, 141, 0.767);
+}
+
+@media (max-width: 1024px) {
+  .cardSelectorContainer {
+    width: 80%;
+  }
+
+  .card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    align-items: center;
+    text-align: center;
+  }
+
+  .searchContainer {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cardSelectorContainer {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .cardContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .card img {
+    max-height: 220px;
+  }
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+  z-index: 10;
+  position: relative;
+}
+
+.pageNumber {
+  background-color: #4e5dbd;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.pageNumber:hover {
+  background-color: #5f6ee6;
+  transform: scale(1.05);
+}
+
+.pageNumber.active {
+  background-color: #737eca;
+  font-weight: bold;
+  transform: scale(1.1);
+}
+
+.pageNumber:disabled {
+  background-color: #3d3d3d;
+  cursor: not-allowed;
+}
+
+.searchInput {
+  width: 70vh;
+
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  color: white;
+  padding: 8px 12px;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.searchInput:focus {
+  border-color: white;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+  input.searchInput {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  input.searchInput {
+    font-size: 0.8rem;
+    padding: 5px 8px;
+  }
 }
